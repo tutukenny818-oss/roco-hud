@@ -1,1 +1,1 @@
-{"versionCode":52,"versionName":"4.30","url":"https://github.com/tutukenny818-oss/roco-hud/releases/download/latest/rocohud-overlay.apk","note":"4.30 更新源改用 raw 直连（绕开 GitHub Release 的 CDN 缓存）"}
+{"versionCode":57,"versionName":"4.35","url":"https://github.com/tutukenny818-oss/roco-hud/releases/download/latest/rocohud-overlay.apk","note":"4.35：满声判据改回 voice == ±100 dB；模型页声音滑杆改 1 dB 步进并直接显示 dB，身高直接显示米（0.63~0.90 M）；判定浮窗声音改 dB；新增满声菊花梨新增提醒与判定页开关。"}
